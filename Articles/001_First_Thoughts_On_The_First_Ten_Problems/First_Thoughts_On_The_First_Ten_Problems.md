@@ -27,26 +27,31 @@
 
 ## First Unconditional Variable Portion:
 
-| Language | Unconditional Beginning Portion |
-| -------- | ------------------------------- |
-|          |                                 |
-
-    def camelCaseFunctionName(self, camelCaseVariableNameOne: list[int]/ListNode | None/str/int, camelCaseVariableNameTwo: list[int]/ListNode | None/str/int, ...) -> linst[int]/ListNode | None/int/float/str/bool:
-
-    twoSum                      (self, nums: list[int], target: int)                -> list[int]:
-    addTwoNumbers               (self, l1: ListNode | None, l2: ListNode | None)    -> ListNode | None:
-    lengthOfLongestSubstring    (self, s: str)                                      -> int:
-    findMedianSortedArrays      (self, nums1: list[int], nums2: list[int])          -> float:
-    longestPalindrome           (self, s: str)                                      -> str:
-    convert                     (self, s: str, numRows: int)                        -> str:
-    reverse                     (self, x: int)                                      -> int:
-    myAtoi                      (self, s: str)                                      -> int:
-    isPalindrome                (self, x: int)                                      -> bool:
-    isMatch                     (self, s: str, p: str)                              -> bool:
+| Language | Unconditional Beginning Portion                                                                                                                                                                                                                     |
+| -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Python 3 | def functionName(self, variableName: variableType, ...) -> variableType:                                                                                                                                                                            |
+| Python   | def functionName(self, variableName, ...):<br>&nbsp;&nbsp;&nbsp;&nbsp;"""<br>&nbsp;&nbsp;&nbsp;&nbsp;:type variableName: variableType<br>&nbsp;&nbsp;&nbsp;&nbsp;...<br>&nbsp;&nbsp;&nbsp;&nbsp;:rtype: variableType<br>&nbsp;&nbsp;&nbsp;&nbsp;""" |
+| C        | variableType functionName(variableType variableName, ...) {                                                                                                                                                                                         |
+|          |                                                                                                                                                                                                                                                     |
+|          |                                                                                                                                                                                                                                                     |
+|          |                                                                                                                                                                                                                                                     |
+|          |                                                                                                                                                                                                                                                     |
+|          |                                                                                                                                                                                                                                                     |
 
 | Not Applicable |
 | -------------- |
 |                |
+
+(int* nums, int numsSize, int target, int* returnSize) {
+(struct ListNode* l1, struct ListNode* l2) {
+(char* s) {
+(int* nums1, int nums1Size, int* nums2, int nums2Size) {
+(char* s) {
+(char* s, int numRows) {
+(int x){
+(char* s) {
+(int x) {
+(char* s, char* p) {
 
 ## Ending Portion:
 
