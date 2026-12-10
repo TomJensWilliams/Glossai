@@ -42,16 +42,13 @@
 | -------------- |
 |                |
 
-(int* nums, int numsSize, int target, int* returnSize) {
-(struct ListNode* l1, struct ListNode* l2) {
-(char* s) {
-(int* nums1, int nums1Size, int* nums2, int nums2Size) {
-(char* s) {
-(char* s, int numRows) {
-(int x){
-(char* s) {
-(int x) {
-(char* s, char* p) {
+    vector<int> twoSum(vector<int>& nums, int target) {
+    ListNode* addTwoNumbers(ListNode* l1, ListNode* l2) {
+    int lengthOfLongestSubstring(string s) {
+    double findMedianSortedArrays(vector<int>& nums1, vector<int>& nums2) {
+            string longestPalindrome(string s) {
+    string convert(string s, int numRows) {
+    int reverse(int x) {
 
 ## Ending Portion:
 
