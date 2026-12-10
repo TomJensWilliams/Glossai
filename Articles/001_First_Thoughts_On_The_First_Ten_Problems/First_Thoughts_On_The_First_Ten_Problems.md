@@ -1,68 +1,85 @@
+C > C++ > Rust > Go >
+Swift > Dart > C# >
+Java > Kotlin > Scala >
+Racket > Erlang > Elixir >
+Ruby > Python > PHP > JavaScript > TypeScript
+
 ## Unconditional Beginning Portion:
 
-| Language | Unconditional Beginning Portion                     |
-| -------- | --------------------------------------------------- |
-| Python3  | class Solution:                                     |
-| Python   | class Solution(object):                             |
-| C++      | class Solution {<br>&nbsp;&nbsp;&nbsp;&nbsp;public: |
-| Java     | class Solution {                                    |
-| C#       | public class Solution {                             |
-| Swift    | class Solution {                                    |
-| Rust     | impl Solution {                                     |
-| Kotlin   | class Solution {                                    |
-| Scala    | object Solution {                                   |
-| PHP      | class Solution {                                    |
-| Dart     | class Solution {                                    |
-| Elixir   | defmodule Solution do                               |
+| Language | Unconditional Beginning Portion |
+| -------- | ------------------------------- |
+| C++      | class Solution {<br>public:     |
+| Rust     | impl Solution {                 |
+| Swift    | class Solution {                |
+| Dart     | class Solution {                |
+| C#       | public class Solution {         |
+| Java     | class Solution {                |
+| Kotlin   | class Solution {                |
+| Scala    | object Solution {               |
+| Elixir   | defmodule Solution do           |
+| Python3  | class Solution:                 |
+| Python   | class Solution(object):         |
+| PHP      | class Solution {                |
 
 | Not Applicable |
 | -------------- |
 | C              |
 | Go             |
+| Racket         |
+| Erlang         |
+| Ruby           |
 | JavaScript     |
 | TypeScript     |
-| Ruby           |
-| Erlang         |
-| Racket         |
 
 ## First Unconditional Variable Portion:
 
-| Language | Unconditional Beginning Portion                                                                                                                                                                                                                     |
-| -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Python 3 | def functionName(self, variableName: variableType, ...) -> variableType:                                                                                                                                                                            |
-| Python   | def functionName(self, variableName, ...):<br>&nbsp;&nbsp;&nbsp;&nbsp;"""<br>&nbsp;&nbsp;&nbsp;&nbsp;:type variableName: variableType<br>&nbsp;&nbsp;&nbsp;&nbsp;...<br>&nbsp;&nbsp;&nbsp;&nbsp;:rtype: variableType<br>&nbsp;&nbsp;&nbsp;&nbsp;""" |
-| C        | variableType functionName(variableType variableName, ...) {                                                                                                                                                                                         |
-|          |                                                                                                                                                                                                                                                     |
-|          |                                                                                                                                                                                                                                                     |
-|          |                                                                                                                                                                                                                                                     |
-|          |                                                                                                                                                                                                                                                     |
-|          |                                                                                                                                                                                                                                                     |
+| Language   | First Unconditional Variable Portion                                                                                                                                                                                                                |
+| ---------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| C          | variableType functionName(variableType variableName, ...) {                                                                                                                                                                                         |
+| C++        | varialbeType functionName(variableType variableName, ...) {                                                                                                                                                                                         |
+| Rust       | pub fn functionName(variableName: variableType, ...) -> variableType {                                                                                                                                                                              |
+| Go         | func functionName(variableName variableType, ...) variableType {                                                                                                                                                                                    |
+| Swift      | func functionName(\_ variableName: variableType, ...) -> variableType {                                                                                                                                                                             |
+| Dart       | variableType functionName(variableType variableName, ...) {                                                                                                                                                                                         |
+| C#         | public variableType functionName (variableType varialbeName, ...) {                                                                                                                                                                                 |
+| Java       | public variableType functionName (variableType variableName, ...) {                                                                                                                                                                                 |
+| Kotlin     |                                                                                                                                                                                                                                                     |
+| Scala      |                                                                                                                                                                                                                                                     |
+| Racket     | (define/contract (function-name variable-name ...)<br>&nbsp;&nbsp;&nbsp;&nbsp;(-> variable-type? ...)<br>&nbsp;&nbsp;&nbsp;&nbsp;)                                                                                                                  |
+| Erlang     |                                                                                                                                                                                                                                                     |
+| Elixir     |                                                                                                                                                                                                                                                     |
+| Ruby       |                                                                                                                                                                                                                                                     |
+| Python 3   | def functionName(self, variableName: variableType, ...) -> variableType:                                                                                                                                                                            |
+| Python     | def functionName(self, variableName, ...):<br>&nbsp;&nbsp;&nbsp;&nbsp;"""<br>&nbsp;&nbsp;&nbsp;&nbsp;:type variableName: variableType<br>&nbsp;&nbsp;&nbsp;&nbsp;...<br>&nbsp;&nbsp;&nbsp;&nbsp;:rtype: variableType<br>&nbsp;&nbsp;&nbsp;&nbsp;""" |
+| PHP        |                                                                                                                                                                                                                                                     |
+| JavaScript |                                                                                                                                                                                                                                                     |
+| TypeScript |                                                                                                                                                                                                                                                     |
 
 | Not Applicable |
 | -------------- |
 |                |
 
-    vector<int> twoSum(vector<int>& nums, int target) {
-    ListNode* addTwoNumbers(ListNode* l1, ListNode* l2) {
-    int lengthOfLongestSubstring(string s) {
-    double findMedianSortedArrays(vector<int>& nums1, vector<int>& nums2) {
-            string longestPalindrome(string s) {
-    string convert(string s, int numRows) {
-    int reverse(int x) {
-
 ## Ending Portion:
 
-| Language | Unconditional Beginning Portion |
-| -------- | ------------------------------- |
-| C        | }                               |
-| C++      | &nbsp;&nbsp;&nbsp;&nbsp;}<br>}; |
-| Java     |                                 |
-| C#       | &nbsp;&nbsp;&nbsp;&nbsp;}<br>}  |
-|          |                                 |
-|          |                                 |
-|          |                                 |
-|          |                                 |
-|          |                                 |
+| Language   | Ending Portion                  |
+| ---------- | ------------------------------- |
+| C          | }                               |
+| C++        | &nbsp;&nbsp;&nbsp;&nbsp;}<br>}; |
+| Rust       |                                 |
+| Go         |                                 |
+| Swift      |                                 |
+| Dart       |                                 |
+| C#         | &nbsp;&nbsp;&nbsp;&nbsp;}<br>}  |
+| Java       |                                 |
+| Kotlin     |                                 |
+| Scala      |                                 |
+| Racket     |                                 |
+| Erlang     |                                 |
+| Elixir     |                                 |
+| Ruby       |                                 |
+| PHP        |                                 |
+| JavaScript |                                 |
+| TypeScript |                                 |
 
 | Not Applicable |
 | -------------- |
@@ -70,26 +87,6 @@
 | Python         |
 
 ## Conditional Beginning Portion:
-
-### Python3:
-
-```
-# Definition for singly-linked list.
-# class ListNode(object):
-#     def __init__(self, val=0, next=None):
-#         self.val = val
-#         self.next = next
-```
-
-### Python:
-
-```
-# Definition for singly-linked list.
-# class ListNode:
-#     def __init__(self, val=0, next=None):
-#         self.val = val
-#         self.next = next
-```
 
 ### C:
 
@@ -118,31 +115,25 @@
  */
 ```
 
-### Java:
+### Rust:
 
 ```
-/**
- * Definition for singly-linked list.
- * public class ListNode {
- *     int val;
- *     ListNode next;
- *     ListNode() {}
- *     ListNode(int val) { this.val = val; }
- *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
- * }
- */
-```
-
-### C#:
-
-```
-/**
- * Definition for singly-linked list.
- * struct ListNode {
- *     int val;
- *     struct ListNode *next;
- * };
- */
+// Definition for singly-linked list.
+// #[derive(PartialEq, Eq, Clone, Debug)]
+// pub struct ListNode {
+//   pub val: i32,
+//   pub next: Option<Box<ListNode>>
+// }
+//
+// impl ListNode {
+//   #[inline]
+//   fn new(val: i32) -> Self {
+//     ListNode {
+//       next: None,
+//       val
+//     }
+//   }
+// }
 ```
 
 ### Go:
@@ -172,25 +163,44 @@
  */
 ```
 
-### Rust:
+### Dart:
 
 ```
-// Definition for singly-linked list.
-// #[derive(PartialEq, Eq, Clone, Debug)]
-// pub struct ListNode {
-//   pub val: i32,
-//   pub next: Option<Box<ListNode>>
-// }
-//
-// impl ListNode {
-//   #[inline]
-//   fn new(val: i32) -> Self {
-//     ListNode {
-//       next: None,
-//       val
-//     }
-//   }
-// }
+/**
+ * Definition for singly-linked list.
+ * class ListNode {
+ *   int val;
+ *   ListNode? next;
+ *   ListNode([this.val = 0, this.next]);
+ * }
+ */
+```
+
+### C#:
+
+```
+/**
+ * Definition for singly-linked list.
+ * struct ListNode {
+ *     int val;
+ *     struct ListNode *next;
+ * };
+ */
+```
+
+### Java:
+
+```
+/**
+ * Definition for singly-linked list.
+ * public class ListNode {
+ *     int val;
+ *     ListNode next;
+ *     ListNode() {}
+ *     ListNode(int val) { this.val = val; }
+ *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
+ * }
+ */
 ```
 
 ### Kotlin:
@@ -217,6 +227,80 @@
  *   var x: Int = _x
  * }
  */
+```
+
+### Racket:
+
+```
+; Definition for singly-linked list:
+#|
+
+; val : integer?
+; next : (or/c list-node? #f)
+(struct list-node
+  (val next) #:mutable #:transparent)
+
+; constructor
+(define (make-list-node [val 0])
+  (list-node val #f))
+
+|#
+```
+
+### Erlang:
+
+```
+%% Definition for singly-linked list.
+%%
+%% -record(list_node, {val = 0 :: integer(),
+%%                     next = null :: 'null' | #list_node{}}).
+```
+
+### Elixir:
+
+```
+# Definition for singly-linked list.
+#
+# defmodule ListNode do
+#   @type t :: %__MODULE__{
+#           val: integer,
+#           next: ListNode.t() | nil
+#         }
+#   defstruct val: 0, next: nil
+# end
+```
+
+### Ruby:
+
+```
+# Definition for singly-linked list.
+# class ListNode
+#     attr_accessor :val, :next
+#     def initialize(val = 0, _next = nil)
+#         @val = val
+#         @next = _next
+#     end
+# end
+```
+
+### Python3:
+
+```
+# Definition for singly-linked list.
+# class ListNode(object):
+#     def __init__(self, val=0, next=None):
+#         self.val = val
+#         self.next = next
+```
+
+### Python:
+
+```
+# Definition for singly-linked list.
+# class ListNode:
+#     def __init__(self, val=0, next=None):
+#         self.val = val
+#         self.next = next
 ```
 
 ### PHP:
@@ -263,72 +347,26 @@
  */
 ```
 
-### Ruby:
+## Variable Types:
 
-```
-# Definition for singly-linked list.
-# class ListNode
-#     attr_accessor :val, :next
-#     def initialize(val = 0, _next = nil)
-#         @val = val
-#         @next = _next
-#     end
-# end
-```
-
-### Dart:
-
-```
-/**
- * Definition for singly-linked list.
- * class ListNode {
- *   int val;
- *   ListNode? next;
- *   ListNode([this.val = 0, this.next]);
- * }
- */
-```
-
-### Elixir:
-
-```
-# Definition for singly-linked list.
-#
-# defmodule ListNode do
-#   @type t :: %__MODULE__{
-#           val: integer,
-#           next: ListNode.t() | nil
-#         }
-#   defstruct val: 0, next: nil
-# end
-```
-
-### Erlang:
-
-```
-%% Definition for singly-linked list.
-%%
-%% -record(list_node, {val = 0 :: integer(),
-%%                     next = null :: 'null' | #list_node{}}).
-```
-
-### Racket:
-
-```
-; Definition for singly-linked list:
-#|
-
-; val : integer?
-; next : (or/c list-node? #f)
-(struct list-node
-  (val next) #:mutable #:transparent)
-
-; constructor
-(define (make-list-node [val 0])
-  (list-node val #f))
-
-|#
-```
+| Variable            | \|  | C                 | C++         | Rust                  | Go         | Swift | Dart      | C#    | Java  | Kotlin | Scala | Racket | Erlang | Elixir | Ruby | Python3 | Python | PHP | JavaScript | TypeScript |
+| ------------------- | --- | ----------------- | ----------- | --------------------- | ---------- | ----- | --------- | ----- | ----- | ------ | ----- | ------ | ------ | ------ | ---- | ------- | ------ | --- | ---------- | ---------- |
+| Problem 1<br>Return | \|  | int\*             | vector<int> | Vec<i32>              | []int      | [Int] | List<int> | int[] | int[] |        |       |        |        |        |      |         |        |     |            |            |
+| Nums                | \|  | int\*             | vector<int> | Vec<i32>              | []int      | [Int] | List<int> | int[] | int[] |        |       |        |        |        |      |         |        |     |            |            |
+| Target              | \|  | int               | int         | i32                   | int        | Int   | int       | int   | int   |        |       |        |        |        |      |         |        |     |            |            |
+| Problem 2<br>Return | \|  | struct ListNode\* | ListNode\*  | Option<Box<ListNode>> | \*ListNode |       |           |       |       |        |       |        |        |        |      |         |        |     |            |            |
+| l1                  | \|  | struct ListNode\* | ListNode\*  | Option<Box<ListNode>> | \*ListNode |       |           |       |       |        |       |        |        |        |      |         |        |     |            |            |
+| l2                  | \|  | struct ListNode\* | ListNode\*  | Option<Box<ListNode>> | \*ListNode |       |           |       |       |        |       |        |        |        |      |         |        |     |            |            |
+|                     | \|  |                   |             |                       |            |       |           |       |       |        |       |        |        |        |      |         |        |     |            |            |
+|                     | \|  |                   |             |                       |            |       |           |       |       |        |       |        |        |        |      |         |        |     |            |            |
+|                     | \|  |                   |             |                       |            |       |           |       |       |        |       |        |        |        |      |         |        |     |            |            |
+|                     | \|  |                   |             |                       |            |       |           |       |       |        |       |        |        |        |      |         |        |     |            |            |
+|                     | \|  |                   |             |                       |            |       |           |       |       |        |       |        |        |        |      |         |        |     |            |            |
+|                     | \|  |                   |             |                       |            |       |           |       |       |        |       |        |        |        |      |         |        |     |            |            |
+|                     | \|  |                   |             |                       |            |       |           |       |       |        |       |        |        |        |      |         |        |     |            |            |
+|                     | \|  |                   |             |                       |            |       |           |       |       |        |       |        |        |        |      |         |        |     |            |            |
+|                     | \|  |                   |             |                       |            |       |           |       |       |        |       |        |        |        |      |         |        |     |            |            |
+|                     | \|  |                   |             |                       |            |       |           |       |       |        |       |        |        |        |      |         |        |     |            |            |
 
 ## Just C:
 
