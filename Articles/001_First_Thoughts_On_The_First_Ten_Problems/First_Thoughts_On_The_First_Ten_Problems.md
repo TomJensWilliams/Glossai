@@ -43,8 +43,8 @@ Ruby > Python > PHP > JavaScript > TypeScript
 | Dart       | variableType functionName(variableType variableName, ...) {                                                                                                                                                                                         |
 | C#         | public variableType functionName (variableType varialbeName, ...) {                                                                                                                                                                                 |
 | Java       | public variableType functionName (variableType variableName, ...) {                                                                                                                                                                                 |
-| Kotlin     |                                                                                                                                                                                                                                                     |
-| Scala      |                                                                                                                                                                                                                                                     |
+| Kotlin     | fun functionName(variableName: variableType, ...): variableType{                                                                                                                                                                                    |
+| Scala      | def functionName(variableName: variableType, ...): variableType = {                                                                                                                                                                                 |
 | Racket     | (define/contract (function-name variable-name ...)<br>&nbsp;&nbsp;&nbsp;&nbsp;(-> variable-type? ...)<br>&nbsp;&nbsp;&nbsp;&nbsp;)                                                                                                                  |
 | Erlang     |                                                                                                                                                                                                                                                     |
 | Elixir     |                                                                                                                                                                                                                                                     |
@@ -58,6 +58,20 @@ Ruby > Python > PHP > JavaScript > TypeScript
 | Not Applicable |
 | -------------- |
 |                |
+
+| To Be Covered Later |
+| ------------------- |
+
+| Scala Pattern functionPattern = Pattern.compile(
+"(\\w+)\\s+(\\w+)\\(([^)]_)\\)\\s_\\{"
+);Pattern functionPattern = Pattern.compile(
+"(\\w+)\\s+(\\w+)\\(([^)]_)\\)\\s_\\{"
+);Pattern functionPattern = Pattern.compile(
+"(\\w+)\\s+(\\w+)\\(([^)]_)\\)\\s_\\{"
+);asdasdfPattern functionPattern = Pattern.compile(
+"(\\w+)\\s+(\\w+)\\(([^)]_)\\)\\s_\\{"
+);Pattern functionPattern = Pattern.compile(
+"(\\w+)\\s+(\\w+)\\(([^)]_)\\)\\s_\\{";
 
 ## Ending Portion:
 

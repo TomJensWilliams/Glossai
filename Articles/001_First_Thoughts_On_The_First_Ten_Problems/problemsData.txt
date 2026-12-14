@@ -1,0 +1,92 @@
+[
+    {
+        "problemLanguage": "C",
+        "problemNumber": "1",
+        "problemString": "
+			/**
+			 * Note: The returned array must be malloced, assume caller calls free().
+			 */
+			int* twoSum(int* nums, int numsSize, int target, int* returnSize) {
+			    
+			}"
+    },
+    {
+        "problemLanguage": "C",
+        "problemNumber": "10",
+        "problemString": "
+			bool isMatch(char* s, char* p) {
+			    
+			}"
+    },
+    {
+        "problemLanguage": "C",
+        "problemNumber": "2",
+        "problemString": "
+			/**
+			 * Definition for singly-linked list.
+			 * struct ListNode {
+			 *     int val;
+			 *     struct ListNode *next;
+			 * };
+			 */
+			struct ListNode* addTwoNumbers(struct ListNode* l1, struct ListNode* l2) {
+			    
+			}"
+    },
+    {
+        "problemLanguage": "C",
+        "problemNumber": "3",
+        "problemString": "
+			int lengthOfLongestSubstring(char* s) {
+			    
+			}"
+    },
+    {
+        "problemLanguage": "C",
+        "problemNumber": "4",
+        "problemString": "
+			double findMedianSortedArrays(int* nums1, int nums1Size, int* nums2, int nums2Size) {
+			    
+			}"
+    },
+    {
+        "problemLanguage": "C",
+        "problemNumber": "5",
+        "problemString": "
+			char* longestPalindrome(char* s) {
+			    
+			}"
+    },
+    {
+        "problemLanguage": "C",
+        "problemNumber": "6",
+        "problemString": "
+			char* convert(char* s, int numRows) {
+			    
+			}"
+    },
+    {
+        "problemLanguage": "C",
+        "problemNumber": "7",
+        "problemString": "
+			int reverse(int x){
+			
+			}"
+    },
+    {
+        "problemLanguage": "C",
+        "problemNumber": "8",
+        "problemString": "
+			int myAtoi(char* s) {
+			    
+			}"
+    },
+    {
+        "problemLanguage": "C",
+        "problemNumber": "9",
+        "problemString": "
+			bool isPalindrome(int x) {
+			    
+			}"
+    }
+]
